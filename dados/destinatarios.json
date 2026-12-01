@@ -87,6 +87,13 @@
    "linhas": ["MM. Juiz de Direito", "Poder Judiciário", "Central de Cumprimento de Sentença Cível"],
    "cidade": "Goiânia/GO", "vocativo": "Excelentíssimo Senhor Juiz,"},
 
+  {"id": "juiz-1upj-familia-goiania", "grupo": "Judiciário — outras comarcas",
+   "rotulo": "Goiânia — 1ª Unidade de Processamento Judicial (Varas de Família)",
+   "tratamento": "excelentissimo", "nome": "Dr. Wilson Ferreira Ribeiro",
+   "linhas": ["MM. Juiz de Direito", "Poder Judiciário",
+              "1ª Unidade de Processamento Judicial (Varas de Família)"],
+   "cidade": "Goiânia/GO", "vocativo": "Excelentíssimo Senhor Juiz,"},
+
   {"id": "juiz-juizado-buriti-alegre", "grupo": "Judiciário — outras comarcas",
    "rotulo": "Buriti Alegre — Juizado Especial Cível",
    "tratamento": "excelentissimo", "nome": "Dr. Raígor Nascimento Borges",
